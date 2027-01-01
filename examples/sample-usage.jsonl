@@ -1,0 +1,11 @@
+{"ts": "2026-12-30T13:21:47Z", "lane": "draft-summary", "model": "cheap-model-a", "status": "error", "error": "empty response", "logical_call_id": "call-1", "tokens_in": 800, "tokens_out": 0, "prompt_chars": 3200, "output_chars": 0, "attempt_duration_ms": 9000, "ab_variant": "floor-2000"}
+{"ts": "2026-12-30T13:21:47Z", "lane": "draft-summary", "model": "cheap-model-b", "status": "success", "logical_call_id": "call-1", "tokens_in": 800, "tokens_out": 400, "prompt_chars": 3200, "output_chars": 1600, "attempt_duration_ms": 6000}
+{"ts": "2026-12-30T14:21:47Z", "lane": "draft-summary", "model": "cheap-model-b", "status": "outcome", "outcome": "kept"}
+{"ts": "2026-12-31T09:21:47Z", "lane": "code-review", "model": "cheap-model-a", "status": "success", "logical_call_id": "call-2", "tokens_in": 2000, "tokens_out": 900, "prompt_chars": 8000, "output_chars": 3600}
+{"ts": "2026-12-31T10:21:47Z", "lane": "code-review", "model": "cheap-model-a", "status": "outcome", "outcome": "fixed"}
+{"ts": "2026-12-31T19:21:47Z", "lane": "code-review", "model": null, "status": "gate_refusal", "error": "secret gate refusal"}
+{"ts": "2027-01-01T05:21:47Z", "lane": "draft-summary", "model": "cheap-model-a", "status": "error", "error": "timeout after 25s", "logical_call_id": "call-3"}
+{"ts": "2027-01-01T06:21:47Z", "lane": "draft-summary", "model": "cheap-model-b", "status": "error", "error": "HTTP 429 rate limit", "logical_call_id": "call-3"}
+{"ts": "2027-01-01T10:21:47Z", "lane": "draft-summary", "model": "cheap-model-b", "status": "success", "logical_call_id": "call-4", "tokens_in": 700, "tokens_out": 300, "prompt_chars": 2800, "output_chars": 1200}
+{"ts": "2027-01-01T11:21:47Z", "lane": "draft-summary", "model": "cheap-model-b", "status": "outcome", "outcome": "discarded"}
+{"ts": "2027-01-01T13:21:47Z", "lane": "draft-summary", "model": "cheap-model-a", "status": "success", "test": true}
